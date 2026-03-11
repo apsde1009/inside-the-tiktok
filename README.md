@@ -4,7 +4,8 @@
 > **Team Members:**Zhaoyi Wang
 
 ## 📖 Abstract
-**Inside the TikTok** is a critical design installation that deconstructs and physicalizes the invisible recommendation mechanisms of short-video platforms. By replacing the frictionless touchscreen with mechanical arcade buttons and visualizing the data trajectory in an infinite spatial map, the project opens the "black box" of the algorithm ($Score = f(U, C, E)$). It aims to reveal how stealthy UI design induces passive consumption and to make users acutely aware of the digital footprints they leave behind.
+
+**Inside the TikTok** is a critical design installation that deconstructs and physicalizes the invisible recommendation mechanisms of short-video platforms. By replacing the frictionless touchscreen with mechanical arcade buttons and visualizing the data trajectory in an infinite spatial map, the project opens the "black box" of the algorithm . It aims to reveal how stealthy UI design induces passive consumption and to make users acutely aware of the digital footprints they leave behind.
 
 ## 🎯 Research Focus
 * **Stealth UI & Friction:** How do interface designs (e.g., edge-placed buttons, infinite scroll, exit friction) shape unconscious user behavior and maximize data extraction?
